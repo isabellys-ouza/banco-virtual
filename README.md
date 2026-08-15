@@ -48,5 +48,3 @@ Este projeto tem caráter exclusivamente educacional e foi desenvolvido para con
 * Operadores matemáticos;
 * Métodos;
 * Formatação de saída no terminal.
-
-<3
